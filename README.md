@@ -1,7 +1,7 @@
 # 📊 Tesla Stock Performance Dashboard – Insights & Analysis
 
 ## 🧭 Objective
-The objective of this dashboard is to analyze the recent stock performance of :contentReference[oaicite:0]{index=0} by tracking price movements, volatility, and trading behavior. It aims to provide a clear understanding of trends over time and support data-driven investment or business decisions.
+The objective of this dashboard is to analyze the recent stock performance by tracking price movements, volatility, and trading behavior. It aims to provide a clear understanding of trends over time and support data-driven investment or business decisions.
 
 ---
 
@@ -63,4 +63,4 @@ The objective of this dashboard is to analyze the recent stock performance of :c
 
 ## 📊 Summary
 
-This dashboard provides a comprehensive view of :contentReference[oaicite:1]{index=1} stock performance, revealing a **bearish trend with high volatility and strong selling pressure**. It serves as a valuable analytical tool for understanding market dynamics and making informed financial decisions.
+This dashboard provides a comprehensive view of :contentReference[oaicite:1]{index=1} stock performance, revealing a **trend with high volatility and strong selling pressure**. It serves as a valuable analytical tool for understanding market dynamics and making informed financial decisions.
